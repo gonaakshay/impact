@@ -1,3 +1,5 @@
 fastapi
 uvicorn
 pydantic
+reportlab
+python-multipart
